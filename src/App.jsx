@@ -55,3 +55,14 @@ const App = () => {
 }
 
 export default App
+
+
+// to upload the project on github 
+// git version
+// cd projectName
+// git init 
+// git add . 
+// git commit -m "First commit"
+// git remote add origin repositoryurl
+// git branch -M main 
+// git push -u origin main 
